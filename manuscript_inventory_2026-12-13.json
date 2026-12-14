@@ -1,0 +1,226 @@
+{
+  "schema": "research-manuscript-inventory-1",
+  "date": "2026-12-13",
+  "repository": "nousentllc/VP-VNP-Review",
+  "baseline_main": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+  "scope": "The research review, recovered and expanded audit, v1.1 dossier, and verdict PDF/TeX pairs remain preserved. The `primary/` paper is external source material and is not counted as a newly authored manuscript.",
+  "entries": [
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "primary/vp-vnp/paper.pdf",
+      "bytes": 1023554,
+      "git_blob": "5f7608fd559424700bd870430f68e6cd08c0a564",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "publication/expanded-2026-11-26/VP_VNP_Expanded_Academic_Audit.pdf",
+      "bytes": 638246,
+      "git_blob": "48819ca2763c279701f67837654239964e8eb44d",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "publication/expanded-2026-11-26/VP_VNP_Expanded_Academic_Audit.tex",
+      "bytes": 281075,
+      "git_blob": "071ce0e89a65ea86f68c9e565933c0202caa7559",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "publication/expanded-2026-11-26/recovered/VP_VNP_Academic_Audit_42pp_Recovered.pdf",
+      "bytes": 538341,
+      "git_blob": "4b083bc38fb3f5689d8ba29237400b7db0d8dbeb",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "publication/expanded-2026-11-26/recovered/VP_VNP_Academic_Audit_42pp_Recovered.tex",
+      "bytes": 138366,
+      "git_blob": "5cbbdb513d6a6bc15dc3a3a7452400cc6c96c37f",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "publication/v1.1/VP_VNP_Audit_and_Dossier_v1.1.pdf",
+      "bytes": 668596,
+      "git_blob": "20b93727ed5199f573fb063938567f19301a5199",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "publication/v1.1/VP_VNP_Audit_and_Dossier_v1.1.tex",
+      "bytes": 294790,
+      "git_blob": "14cc3bbb74060ea2c25472c31819524e3eaf2947",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/VP_VNP_Research_Review.pdf",
+      "bytes": 568337,
+      "git_blob": "44c0adc1b5be4c3e7094c5ef7c8371bd26abbfbf",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/VP_VNP_Research_Review.tex",
+      "bytes": 48849,
+      "git_blob": "0c22b71325397148776e35de222948bf05937f8a",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass13-conclusions.tex",
+      "bytes": 5714,
+      "git_blob": "f71673c07debce36df2bd9ab325eebe16de68ddb",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass13a.tex",
+      "bytes": 8021,
+      "git_blob": "61b852c512a3bfd04d3b8971bc99d171b1e1d60f",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass13b.tex",
+      "bytes": 10340,
+      "git_blob": "257c232475b787774f0adcb25d13680bd21cbbc3",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass13c.tex",
+      "bytes": 7799,
+      "git_blob": "9cf373341428dd44dad434b4c3363bebf0b58e66",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass13d.tex",
+      "bytes": 5210,
+      "git_blob": "838cbebbf80ff3fce2c7217a6061d0b3eb48479f",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass14-mechanisms.tex",
+      "bytes": 2527,
+      "git_blob": "0cfb1e921aa58cc1774439144daa169f9a7994ab",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass14-synthesis.tex",
+      "bytes": 6162,
+      "git_blob": "338d712f261aed9e6aab2b9c85e4e0b5c6ee3953",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass14a.tex",
+      "bytes": 13264,
+      "git_blob": "2fac22f65658616698a631ab0ab5b167c25d6591",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass14b.tex",
+      "bytes": 18257,
+      "git_blob": "300683dda7f2646ec969c1d161e2a82a486b6482",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass14c.tex",
+      "bytes": 12694,
+      "git_blob": "f198fc58812a8facb96e571772b343bad85d02cd",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass14d.tex",
+      "bytes": 6295,
+      "git_blob": "f8cc536e2a0e511818e0dbf5c78fe0290920bcf4",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass15-evidence.tex",
+      "bytes": 3099,
+      "git_blob": "74d915a0f7ed1d47aa22eb6ec97817ac9641cbbd",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass15-k4.tex",
+      "bytes": 11781,
+      "git_blob": "7d6739e92aea271beeed20aea3d883b5ae7e8820",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass15-k5.tex",
+      "bytes": 9234,
+      "git_blob": "e77e20c9ee4eeb408e5a4dcefcb320afe9f45c9c",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/pass15-k6.tex",
+      "bytes": 10650,
+      "git_blob": "eb63838e9e280d3a669d83dffc6c29eba8fe2f03",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/reader-route.tex",
+      "bytes": 6447,
+      "git_blob": "02408bd45c7a3f1659f739e86b117a458d8d3bca",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/verdict/VP_VNP_Verdict.pdf",
+      "bytes": 129942,
+      "git_blob": "c1c9092f74a3298fe9a6999a6a5c2434023b6476",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "ab62df6d264ff2cfa80de89cfbd1756c5c5511e1",
+      "path": "report/verdict/VP_VNP_Verdict.tex",
+      "bytes": 6971,
+      "git_blob": "725f9de149f286d4be7bc4ae5530cf42df25f1e5",
+      "origin": "existing remote"
+    }
+  ],
+  "new_scientific_verification": false
+}

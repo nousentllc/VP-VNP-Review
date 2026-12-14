@@ -1,5 +1,12 @@
 # VP–VNP research review
 
+## Manuscripts and source preservation · 13 December 2026
+
+The research review, recovered and expanded audit, v1.1 dossier, and verdict PDF/TeX pairs remain preserved. The `primary/` paper is external source material and is not counted as a newly authored manuscript.
+
+[PDF and manuscript catalog](MANUSCRIPTS.md) · [Machine-readable inventory](manuscript_inventory_2026-12-13.json). This reconciliation updates custody and navigation; it does not report a fresh scientific or Lean verification.
+
+
 This repository is a human–AI reading companion to Anthropic’s *VP ≠ VNP Over Every Field*. The theorem and its Lean formalization are the publisher’s work. We reconstruct the path from the paper’s claims through definitions, lemmas and proof dependencies, then turn that path into questions a person can check. The verification runs record which formal declarations and proofs the software accepted.
 
 ![Mind map of the VP–VNP investigation, linking the circuit model and its Lean statement to the flat and contracting cases, verification runs, and independent reading.](report/VP_VNP_investigation_mind_map.png)
