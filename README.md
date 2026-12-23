@@ -1,5 +1,33 @@
 # VP–VNP research review
 
+## Research guide
+
+Reviewed 23 December 2026 · [v1.1 release notes](https://github.com/nousentllc/VP-VNP-Review/blob/c8bbfd7c71f70e63dae9aeafecd03e5139962c90/publication/v1.1/RELEASE_NOTES.md) · [five formal statements](https://github.com/nousentllc/VP-VNP-Review/blob/c8bbfd7c71f70e63dae9aeafecd03e5139962c90/passes/14d-formal.md#L9-L15)
+
+### Manuscript and publication
+
+This audit follows the published algebraic circuit argument from its definitions to the encoded conclusions. Read the 81-page report on [Zenodo](https://doi.org/10.5281/zenodo.24572841) or [Hexagon](https://hexagonmath.org/abs/2612.06172v1).
+
+### Findings and implications
+
+The distinction between polynomial families matters. The Hamiltonian cycle bounds apply over every field. The corresponding permanent bounds require characteristic different from two. The audit addresses algebraic circuit complexity.
+
+### Verification and Lean coverage
+
+The review team rebuilt 324 publisher sources with Lean 4.33.1. Its Linux comparison accepted all five configured declarations, including `Solution.separation` and `Solution.separationClosure`, with Lean and nanoda. The [verification record](passes/14d-formal.md) lists the assumptions.
+
+### Negative results and counterexamples
+
+Agreement on canonical codes alone cannot establish polynomial identity. Preserving a weighted value can also leave unmatched accepting runs of weight zero. These examples limit stronger readings of the prose.
+
+### Open questions
+
+Can an outside operator reproduce both Linux tiers? Can an independent reader confirm that the quantifiers, witness model and approximation definition match the printed claims?
+
+### Versions and reproduction
+
+Use [the v1.1 package](publication/v1.1/README.md) for the manuscript and dossier. The [reproduction guide](REPRODUCE.md) separates the offline checks from the two Linux tiers.
+
 ## Manuscripts and source preservation · 13 December 2026
 
 The research review, recovered and expanded audit, v1.1 dossier, and verdict PDF/TeX pairs remain preserved. The `primary/` paper is external source material and is not counted as a newly authored manuscript.
@@ -25,7 +53,7 @@ If a definition, quantifier or proof step reads differently to you, please show 
 
 The 81-page v1.1 audit corrects the C.1 midpoint derivation, states the field restrictions for the two polynomial families, and specifies the hypotheses of the J.4 resource estimates. The release includes the editable manuscript, all 63 dossier entries, and new review-team replay receipts. Outside-operator Linux Tier 1/2 reproduction and independent human statement assessment remain open. [Read v1.1](publication/v1.1/VP_VNP_Audit_and_Dossier_v1.1.pdf) · [Release notes and open checks](publication/v1.1/RELEASE_NOTES.md) · [Publication package](publication/v1.1/VP_VNP_Publication_Package_v1.1.zip)
 
-Cite the DOI for the exact edition used. The [v1.1 report](https://doi.org/10.5281/zenodo.24572841) and [80-page v1.0 report](https://doi.org/10.5281/zenodo.24568943) share the [report concept DOI](https://doi.org/10.5281/zenodo.24568942). The [original reproducibility software](https://doi.org/10.5281/zenodo.24569000) has its own version DOI. [alphaXiv paper](https://www.alphaxiv.org/abs/2611.lean-vp-vnp-formalization-audit)
+Cite the DOI for the exact edition used. The [v1.1 report](https://doi.org/10.5281/zenodo.24572841) and [80-page v1.0 report](https://doi.org/10.5281/zenodo.24568943) share the [report concept DOI](https://doi.org/10.5281/zenodo.24568942). The [original reproducibility software](https://doi.org/10.5281/zenodo.24569000) has its own version DOI. [alphaXiv paper](https://www.alphaxiv.org/abs/2611.lean-vp-vnp-formalization-audit) · [Hexagon v1, 22 December 2026](https://hexagonmath.org/abs/2612.06172v1)
 
 ## Lean follow-up on ordered decision diagrams
 
